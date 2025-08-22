@@ -1,0 +1,4 @@
+Some notes regarding our submission for A1:
+* At the beginning of the project, our team was not fully aware of the requirement to work via forks. As a result, some initial contributions were made directly to the main repository. Once this was clarified, we adjusted our workflow to follow the prescribed forking process.
+* Earlier in the project, commits were not consistently squashed. We later adopted proper commit squashing practices to maintain a cleaner history.
+* Some issues were created retrospectively, after related work had already begun. Moving forward, we established the practice of opening issues prior to starting any new work to align with the required workflow.
