@@ -6,14 +6,14 @@ We gratefully acknowledge the people who have contributed to this project.
 
 ## 🧑‍💻 Code Contributors
 
-| GitHub Handle | Contribution Areas | Notes |
+| GitHub Handle | Contribution Areas | Contact|
 |---------------|--------------------|-------|
-| [@becky-n](https://github.com/becky-n) | Frontend and backend development, bug fixing, feature implementation 
-| [@AnnaChibel](https://github.com/AnnaChibel) | Frontend development, UI design 
-| [@ayepricots](https://github.com/ayepricots) | Documentation, frontend and backend development
-| [@ivoha](https://github.com/ivoha) | Documentation, frontend and backend development
-| [@jaydelal13](https://github.com/jaydelal13) | Documentation, frontend and backend development
-| [@seeratkawr](https://github.com/seeratkawr) | Documentation, frontend and backend development
+| [@becky-n](https://github.com/becky-n) | Frontend and backend development, bug fixing, feature implementation | rnga701@aucklanduni.ac.nz
+| [@AnnaChibel](https://github.com/AnnaChibel) | Frontend development, UI design | achi359@aucklanduni.ac.nz
+| [@ayepricots](https://github.com/ayepricots) | Documentation, frontend and backend development | athu157@aucklanduni.ac.nz
+| [@ivoha](https://github.com/ivoha) | Documentation, frontend and backend development | thua238@aucklanduni.ac.nz
+| [@jaydelal13](https://github.com/jaydelal13) | Documentation, frontend and backend development | jlal056@aucklanduni.ac.nz
+| [@seeratkawr](https://github.com/seeratkawr) | Documentation, frontend and backend development | sman833@aucklanduni.ac.nz
 
 ---
 
