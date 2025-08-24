@@ -8,7 +8,7 @@ We gratefully acknowledge the people who have contributed to this project.
 
 | GitHub Handle | Contribution Areas | Contact|
 |---------------|--------------------|-------|
-| [@becky-n](https://github.com/becky-n) | Frontend and backend development, bug fixing, feature implementation | rnga701@aucklanduni.ac.nz
+| [@becky-n](https://github.com/becky-n) | Frontend and backend development, bug fixing | rnga701@aucklanduni.ac.nz
 | [@AnnaChibel](https://github.com/AnnaChibel) | Frontend development, UI design | achi359@aucklanduni.ac.nz
 | [@ayepricots](https://github.com/ayepricots) | Documentation, frontend and backend development | athu157@aucklanduni.ac.nz
 | [@ivoha](https://github.com/ivoha) | Documentation, frontend and backend development | thua238@aucklanduni.ac.nz
