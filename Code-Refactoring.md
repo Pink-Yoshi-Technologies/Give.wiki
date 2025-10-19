@@ -37,4 +37,6 @@ if (authUser) {
 }
 ```
 **After**
+```
 useEffect(() => { fetchGroupDetails(); }, []);
+```
