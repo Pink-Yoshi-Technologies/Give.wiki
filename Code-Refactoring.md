@@ -40,6 +40,7 @@ if (authUser) {
 ```js
 useEffect(() => { fetchGroupDetails(); }, []);
 ```
+---
 
 ## 2. Login.jsx Refactor
 
@@ -54,6 +55,8 @@ Inline comments for input fields and action buttons help new developers understa
 - Faster onboarding and debugging.
 - Clearer intent reduces reviewer friction.
 - Easier to maintain or replace authentication flows.
+
+---
 
 ## 3. Profile.jsx Refactor
 
