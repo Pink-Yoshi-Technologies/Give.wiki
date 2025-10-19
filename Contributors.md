@@ -20,12 +20,12 @@ We gratefully acknowledge the people who have contributed to this project.
 ### Assignment 2
 | GitHub Handle | Contribution Areas | Notes |
 |---------------|--------------------|-------|
-| [@dyu343](https://github.com/dyu343) | *Insert roles here* 
-| [@mbut885](https://github.com/mbut885) | *Insert roles here*
-| [@mtha724](https://github.com/mtha724) | *Insert roles here*
-| [@nathantheron](https://github.com/nathantheron) | *Insert roles here* 
-| [@TYforLife](https://github.com/TYforLife) | *Insert roles here*
-| [@yram171](https://github.com/yram171) | *Insert roles here*
+| [@dyu343](https://github.com/dyu343) | Frontend and backend development
+| [@mbut885](https://github.com/mbut885) | Frontend and backend development
+| [@mtha724](https://github.com/mtha724) | Frontend and backend development, documentation
+| [@nathantheron](https://github.com/nathantheron) | Frontend and backend development
+| [@TYforLife](https://github.com/TYforLife) | Frontend and backend development
+| [@yram171](https://github.com/yram171) | Documentation, refactoring
 
 ---
 
