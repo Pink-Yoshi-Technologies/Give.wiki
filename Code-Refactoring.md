@@ -37,6 +37,6 @@ if (authUser) {
 }
 ```
 **After**
-```
+```js
 useEffect(() => { fetchGroupDetails(); }, []);
 ```
