@@ -25,7 +25,7 @@ We gratefully acknowledge the people who have contributed to this project.
 | [@mtha724](https://github.com/mtha724) | Frontend and backend development, documentation
 | [@nathantheron](https://github.com/nathantheron) | Frontend and backend development
 | [@TYforLife](https://github.com/TYforLife) | Frontend and backend development
-| [@yram171](https://github.com/yram171) | Documentation, refactoring
+| [@yram171](https://github.com/yram171) | Frontend development, refactoring, documentation
 
 ---
 
