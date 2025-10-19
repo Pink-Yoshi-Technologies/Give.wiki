@@ -35,6 +35,6 @@ if (authUser) {
     fetch(`/api/groups/${id}`).then(...);
   }
 }
-
+```
 **After**
 useEffect(() => { fetchGroupDetails(); }, []);
